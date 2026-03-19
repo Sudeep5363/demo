@@ -1,4 +1,4 @@
-# Dress Collection - React Shopping Website
+# Shopping Cart - React Shopping Website
 
 ![React](https://img.shields.io/badge/React-18.0-blue?style=flat-square&logo=react)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?style=flat-square&logo=javascript)
@@ -9,7 +9,7 @@ A modern, responsive e-commerce shopping website built with React and JavaScript
 
 ## Overview
 
-Dress Collection is a fully functional React-based shopping website that demonstrates modern web development practices. The application features a responsive design, real-time shopping cart updates, and an intuitive user interface for browsing and purchasing dress items.
+Shopping Cart is a fully functional React-based shopping website that demonstrates modern web development practices. The application features a responsive design, real-time shopping cart updates, and an intuitive user interface for browsing and purchasing dress items.
 
 ## Key Features
 
@@ -45,8 +45,8 @@ Dress Collection is a fully functional React-based shopping website that demonst
 
 1. Clone the repository
 ```bash
-git clone https://github.com/Sudeep5363/dress-collection.git
-cd dress-collection
+git clone https://github.com/Sudeep5363/shopping-cart.git
+cd shopping-cart
 ```
 
 2. Install dependencies
@@ -216,7 +216,7 @@ Created by Sudeep | 2026
 
 ## Support & Contact
 
-For issues or suggestions, please open an [issue](https://github.com/Sudeep5363/dress-collection/issues) on GitHub.
+For issues or suggestions, please open an [issue](https://github.com/Sudeep5363/shopping-cart/issues) on GitHub.
 
 ---
 

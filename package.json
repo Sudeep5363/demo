@@ -1,7 +1,7 @@
 {
-  "name": "elegant-dress-collection",
+  "name": "shopping-cart",
   "version": "1.0.0",
-  "description": "An elegant online shopping platform for dress collection with product filtering, search functionality, and shopping cart management",
+  "description": "Shopping Cart - Online shopping platform with product filtering, search functionality, and shopping cart management",
   "author": "Your Name",
   "license": "MIT",
   "private": true,
