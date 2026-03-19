@@ -11,7 +11,7 @@ function Footer() {
       <div className="footer-container">
         <div className="footer-section">
           <h4>About Us</h4>
-          <p>Dress Collection brings you the finest selection of dresses for every occasion.</p>
+          <p>Shopping Cart brings you the finest selection of products for every occasion.</p>
         </div>
 
         <div className="footer-section">
@@ -26,7 +26,7 @@ function Footer() {
 
         <div className="footer-section">
           <h4>Contact Us</h4>
-          <p>Email: info@dresscollection.com</p>
+          <p>Email: info@shopping-cart.com</p>
           <p>Phone: +91 1234567890</p>
           <p>Address: 123 Fashion Street, City</p>
         </div>
@@ -42,7 +42,7 @@ function Footer() {
       </div>
 
       <div className="footer-bottom">
-        <p>&copy; 2026 Dress Collection. All rights reserved.</p>
+        <p>&copy; 2026 Shopping Cart. All rights reserved.</p>
       </div>
     </footer>
   );

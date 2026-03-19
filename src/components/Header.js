@@ -14,7 +14,7 @@ function Header({ cartCount, onSearch, onCartClick }) {
     <header className="header">
       <div className="header-container">
         <div className="logo">
-          <h1>Dress Collection</h1>
+          <h1>Shopping Cart</h1>
         </div>
 
         <div className="search-bar">
